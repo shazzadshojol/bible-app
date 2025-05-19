@@ -1,9 +1,9 @@
-import 'package:bible_app/app/views/screens/project_uplode_screen.dart';
 import 'package:bible_app/app/views/screens/home_page.dart';
+import 'package:bible_app/app/views/screens/project_uplode_screen.dart';
 import 'package:flutter/material.dart';
 
-import 'student_profile.dart';
 import 'class_details_screen.dart';
+import 'student_profile.dart';
 
 class BottomNav extends StatefulWidget {
   const BottomNav({super.key});
@@ -20,8 +20,8 @@ class _BottomNavState extends State<BottomNav> {
   final List<Widget> _screens = [
     // Fixed syntax
     const HomePage(),
-    const ClassDetailsScreen(),
-    const ProjectUploadScreen(),
+    const ClassDetailsScreen(showBackButton: false),
+    const ProjectUploadScreen(showBackButton: false),
     const StudentProfile(),
   ];
 

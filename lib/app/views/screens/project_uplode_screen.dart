@@ -4,7 +4,9 @@ import 'package:bible_app/app/views/widgets/my_app_bar.dart';
 import 'package:flutter/material.dart';
 
 class ProjectUploadScreen extends StatefulWidget {
-  const ProjectUploadScreen({super.key});
+  final bool showBackButton;
+
+  const ProjectUploadScreen({super.key, this.showBackButton = false});
 
   @override
   _ProjectUploadScreenState createState() => _ProjectUploadScreenState();
@@ -22,8 +24,8 @@ class _ProjectUploadScreenState extends State<ProjectUploadScreen> {
         backgroundColor: Colors.transparent,
         appBar: AppCustomBar(
           title: 'Upload Project',
-          showBackButton: false,
-          showProfileIcon: false,
+          showBackButton: widget.showBackButton,
+          showProfileIcon: !widget.showBackButton,
           showNotificationIcon: true,
           horizontalPadding: 16.0,
         ),

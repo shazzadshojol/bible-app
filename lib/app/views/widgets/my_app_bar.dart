@@ -14,7 +14,7 @@ class AppCustomBar extends StatelessWidget implements PreferredSizeWidget {
   final double horizontalPadding;
 
   const AppCustomBar({
-    Key? key,
+    super.key,
     required this.title,
     this.showBackButton = false,
     this.showNotificationIcon = true,
@@ -25,7 +25,7 @@ class AppCustomBar extends StatelessWidget implements PreferredSizeWidget {
     this.backgroundColor,
     this.actions,
     this.horizontalPadding = 16.0, // Match the default padding in HomePage
-  }) : super(key: key);
+  });
 
   @override
   Widget build(BuildContext context) {

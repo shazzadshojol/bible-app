@@ -5,7 +5,9 @@ import 'package:bible_app/app/views/widgets/my_app_bar.dart';
 import 'package:flutter/material.dart';
 
 class ClassDetailsScreen extends StatelessWidget {
-  const ClassDetailsScreen({super.key});
+  final bool showBackButton;
+
+  const ClassDetailsScreen({super.key, this.showBackButton = false});
 
   @override
   Widget build(BuildContext context) {
@@ -17,9 +19,9 @@ class ClassDetailsScreen extends StatelessWidget {
         backgroundColor: Colors.transparent,
         appBar: AppCustomBar(
           title: 'Class Details',
-          showBackButton: true,
-          showProfileIcon: false, // Not needed when back button is shown
-          showNotificationIcon: false,
+          showBackButton: showBackButton,
+          showProfileIcon: !showBackButton,
+          showNotificationIcon: true,
         ),
         body: SingleChildScrollView(
           child: Padding(

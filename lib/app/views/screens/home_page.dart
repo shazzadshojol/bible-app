@@ -1,8 +1,10 @@
+import 'package:bible_app/app/routes/app_pages.dart';
 import 'package:bible_app/app/theme/app_colors.dart';
 import 'package:bible_app/app/theme/text_theme.dart';
 import 'package:bible_app/app/views/widgets/app_background.dart';
 import 'package:bible_app/app/views/widgets/my_app_bar.dart';
 import 'package:flutter/material.dart';
+import 'package:get/get.dart';
 
 class HomePage extends StatelessWidget {
   const HomePage({super.key});
@@ -182,7 +184,12 @@ class HomePage extends StatelessWidget {
           label: 'Classes',
           color: const Color(0xFFFFD54F),
           // Amber
-          onTap: () {},
+          onTap: () {
+            Get.toNamed(
+              AppRoutes.classDetailsScreen,
+              arguments: {'showBackButton': true},
+            );
+          },
           size: buttonSize,
           iconSize: iconSize,
         ),
@@ -192,7 +199,12 @@ class HomePage extends StatelessWidget {
           label: 'Upload',
           color: const Color(0xFF81C784),
           // Green
-          onTap: () {},
+          onTap: () {
+            Get.toNamed(
+              AppRoutes.projectUplodeScreen,
+              arguments: {'showBackButton': true},
+            );
+          },
           size: buttonSize,
           iconSize: iconSize,
         ),
@@ -202,7 +214,9 @@ class HomePage extends StatelessWidget {
           label: '1-on-1',
           color: const Color(0xFFFF8A65),
           // Orange
-          onTap: () {},
+          onTap: () {
+            Get.toNamed(AppRoutes.oneOnOneLearningPage);
+          },
           size: buttonSize,
           iconSize: iconSize,
         ),
@@ -212,7 +226,9 @@ class HomePage extends StatelessWidget {
           label: 'Badges',
           color: const Color(0xFF9575CD),
           // Purple
-          onTap: () {},
+          onTap: () {
+            Get.toNamed(AppRoutes.badgesScreen);
+          },
           size: buttonSize,
           iconSize: iconSize,
         ),
