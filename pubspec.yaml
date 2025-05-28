@@ -31,14 +31,12 @@ dependencies:
   flutter:
     sdk: flutter
 
-  # State Management
-  get: ^4.6.6
 
-  # UI Components
+  get: ^4.6.6
+  dio: ^5.8.0+1
+  shared_preferences: ^2.5.3
   flutter_screenutil: ^5.9.0
   google_fonts: ^6.1.0
-
-
   cupertino_icons: ^1.0.8
 
 dev_dependencies:
