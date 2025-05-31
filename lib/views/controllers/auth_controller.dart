@@ -6,6 +6,7 @@ import 'package:bible_app/views/controllers/loading_controller.dart';
 import 'package:bible_app/views/widgets/custom_snackbar.dart';
 import 'package:get/get.dart';
 
+// latest auth controller
 class AuthController extends GetxController {
   final LoadingController _loadingController = Get.put(LoadingController());
 
