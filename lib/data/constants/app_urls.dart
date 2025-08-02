@@ -10,4 +10,5 @@ class AppUrls {
   // Search Parent
   static const String searchParent = '$baseUrl/parents';
   static const String requestParent = '$baseUrl/permissions/request';
+  static const String studentProfile = '$baseUrl/student/profile';
 }
